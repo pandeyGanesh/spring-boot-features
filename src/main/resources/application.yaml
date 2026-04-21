@@ -1,0 +1,17 @@
+server:
+  port: 9000
+
+app:
+  db-schema: sbf
+
+spring:
+  application:
+    name: spring-boot-features
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres?currentSchema=${app.db-schema}
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
